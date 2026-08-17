@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Waste Management — Dashboard</title>
+
+  <!-- CSS from repo -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="dashboard.css" />
+  <link rel="stylesheet" href="components.css" />
+  <link rel="stylesheet" href="responsive.css" />
+  <link rel="stylesheet" href="vehicle.css" />
+</head>
+<body>
+  <!-- Root container the scripts can populate -->
+  <div id="app">
+    <!-- Basic containers used by the repo's scripts; will be populated by main.js -->
+    <div id="map" style="height:400px; width:100%"></div>
+    <div id="donut-chart"></div>
+    <div id="history"></div>
+    <div id="vehicle-assignment"></div>
+  </div>
+
+  <!-- Config and app scripts (order matters) -->
+  <script src="config.js"></script>
+  <script src="data.js"></script>
+  <script src="ui.js"></script>
+  <script src="map.js"></script>
+  <script src="charts.js"></script>
+  <script src="history.js"></script>
+  <script src="vehicle.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
